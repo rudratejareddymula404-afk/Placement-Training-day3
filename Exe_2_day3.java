@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+class Ee2_day3 {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+
+        int i = 0, j = 0;
+
+        if (i++ == j++)
+            System.out.println(i-- + "\n" + j--);
+        else
+            System.out.println(--i + "\n" + --j);
+    }
+}
+
